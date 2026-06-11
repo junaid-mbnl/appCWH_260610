@@ -1,3 +1,4 @@
+console.log("Electron started");
 const { app, BrowserWindow } = require('electron');
 
 function createWindow() {
