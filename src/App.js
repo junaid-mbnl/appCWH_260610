@@ -1,25 +1,14 @@
-import logo from './logo.svg';
 import './App.css';
+import TextForm from './components/TextForm';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <TextForm heading="Heading2"/>
     </div>
   );
 }
 
 export default App;
+
+//To keep the content of he text area as a variable we will have to use State concept. Jaise hi ye variable update ho, jaha jaha wo variable use ho rha h wo bhi update ho.
