@@ -1,5 +1,6 @@
 .App {
   text-align: center;
+  background-color: wheat;
 }
 
 .App-logo {
@@ -39,4 +40,7 @@
 
 .textHeadingClass{
   color:blue;
+}
+.DarkModeClass{
+  background-color: #61dafb;
 }
