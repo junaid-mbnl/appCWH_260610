@@ -19,6 +19,7 @@ export default function TextForm(props) {
   const textRef = useRef(null);
   const handleCopy = async () => {
   await navigator.clipboard.writeText(textRef.current.value);
+  props.alertFunc("Copied to Clipboard","success");
   }
   // Handling copy method 2
   const handleCopy2=()=>{
