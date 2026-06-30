@@ -8,11 +8,15 @@ export default function AlertMainPage() {
     const [alert, setAlert] = useState({msg:"Done",typ:"success"});
     // const [alert, setAlert] = useState(null);
     const showAlert=(messgae, iskatype)=>{
-    setAlert({
-        //Yes, making an object.
-        msg: messgae,
-        typ: iskatype, //Could have been type:type same
-        })
+        setAlert({
+            //Yes, making an object.
+            msg: messgae,
+            typ: iskatype, //Could have been type:type same
+            })
+        setTimeout(() => {
+            setAlert({msg:"Default message",typ:"success"});
+        }, 1500);
+        //When showAlert is called, AlertMainPage has to rerender because its state is changing, so the first <AlertDemo> has to show this time as it is responsible.
     }
     return (
         <div>
