@@ -13,6 +13,13 @@ function App() {
   const toggleModeFunction=()=>{
     if(mode==='light'){
       setMode('dark');
+      document.title = "React [Dark]"
+      setInterval(()=>{
+        document.title = "Text Utils is amazing";
+      }, 500)
+      setInterval(()=>{
+        document.title = "Install Text Utils now";
+      }, 1500)
     }
     else{
       setMode('light');
