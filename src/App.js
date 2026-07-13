@@ -37,7 +37,7 @@ function App() {
       <hr/>
       {screen === "text" && <TextForm heading="Heading2"/>}
       {screen === "counter" && <DarkMode/>}
-      {screen === "navbar" && <Navbar title='TexUtils' mode={mode} toggleMode={toggleModeFunction} aboutText='This tab is for demonstration of state value stored in Home despite component getting destroyed at each screen change.'/>}
+      {screen === "navbar" && <Navbar title='GitHub Hosting' mode={mode} toggleMode={toggleModeFunction} aboutText='This tab is for demonstration of state value stored in Home despite component getting destroyed at each screen change.'/>}
       {screen === "alert" && <AlertMainPage/>}
     </div>
     </>

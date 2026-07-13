@@ -2,3 +2,17 @@ CWH
 npx create-react-app app_260610
 cd app_260610
 npm start
+---------------------
+Deployment of create react app.
+npm run build
+gh-pages is used to deploy on github.
+- Github Pages have issues with Routing.
+- Removing href="/" and making href="#", again specifically fir GutHub pages issues. Slash will redirect to unwanted URLs, the code will give warnings for putting # but Nem may ignore for learning purposes.
+Put this in package.json
+  "homepage": "https://myusername.github.io/my-app", replace the username
+Add in scripts 
+"predeploy": "npm run build",
+"deploy": "gh-pages -d build",
+
+npm install --save gh-pages
+npm run deploy
