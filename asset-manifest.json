@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/appCWH_260610/static/css/main.bd75bc60.css",
+    "main.js": "/appCWH_260610/static/js/main.4ecc814b.js",
+    "static/js/453.2faaf21e.chunk.js": "/appCWH_260610/static/js/453.2faaf21e.chunk.js",
+    "index.html": "/appCWH_260610/index.html",
+    "main.bd75bc60.css.map": "/appCWH_260610/static/css/main.bd75bc60.css.map",
+    "main.4ecc814b.js.map": "/appCWH_260610/static/js/main.4ecc814b.js.map",
+    "453.2faaf21e.chunk.js.map": "/appCWH_260610/static/js/453.2faaf21e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bd75bc60.css",
+    "static/js/main.4ecc814b.js"
+  ]
+}
