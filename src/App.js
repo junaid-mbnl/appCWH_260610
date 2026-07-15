@@ -12,16 +12,20 @@ function App() {
   const [screen, setScreen] = useState("text");
 
   const [mode, setMode] = useState("light");
-  const toggleModeFunction = () => {
+
+  const removeBodyClass=()=>{
+    document.body.classList.remove('bg-light')
+    document.body.classList.remove('bg-dark')
+    document.body.classList.remove('bg-success')
+    document.body.classList.remove('bg-warning')
+    document.body.classList.remove('bg-danger')
+    document.body.classList.remove('bg-primary')
+  };
+  const toggleModeFunction = (cls) => {
+    removeBodyClass();
+    document.body.classList.add('bg-'+cls)
     if (mode === "light") {
       setMode("dark");
-      document.title = "React [Dark]";
-      setInterval(() => {
-        document.title = "Text Utils is amazing";
-      }, 500);
-      setInterval(() => {
-        document.title = "Install Text Utils now";
-      }, 1500);
     } else {
       setMode("light");
     }

@@ -9,11 +9,7 @@ export default function Navbar(props) {
         <a className="navbar-brand" href="/">{props.title}</a>
         <Link className="navbar-brand" to="/counter">{props.title}</Link>
 
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
+        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
           aria-controls="navbarSupportedContent"
           aria-expanded="false"
           aria-label="Toggle navigation"
@@ -33,10 +29,13 @@ export default function Navbar(props) {
               </a>
             </li>
           </ul>
-          <div className={`form-check form-switch text-${props.mode === 'light' ? 'dark' : 'light'}`}> {/*Example of using props to define the class definition*/}
-            <input className="form-check-input" onClick={props.toggleMode} type="checkbox" id="flexSwitchCheckDefault" checked={props.mode === "dark"}/>
-            {/* <label className="form-check-label" htmlFor="flexSwitchCheckDefault">Enable {`${props.mode==='light'?'dark':'light'}`} Mode</label> */}
-            <label className="form-check-label" htmlFor="flexSwitchCheckDefault">Enable DarkMode</label>
+          <div className="d-flex">
+            <div className="bg-primary rounded mx-2" onClick={()=>{props.toggleMode('primary')}} style={{height:'30px', width:'30px', cursor:'pointer'}}></div>
+            <div className="bg-success rounded mx-2" onClick={()=>{props.toggleMode('success')}} style={{height:'30px', width:'30px', cursor:'pointer'}}></div>
+            <div className="bg-danger rounded mx-2" onClick={()=>{props.toggleMode('danger')}} style={{height:'30px', width:'30px', cursor:'pointer'}}></div>
+            <div className="bg-warning rounded mx-2" onClick={()=>{props.toggleMode('warning')}} style={{height:'30px', width:'30px', cursor:'pointer'}}></div>
+            <div className="bg-light rounded mx-2 border border-dark border-2" onClick={()=>{props.toggleMode('light')}} style={{height:'30px', width:'30px', cursor:'pointer'}}></div>
+            <div className="bg-dark rounded mx-2" onClick={()=>{props.toggleMode('dark')}} style={{height:'30px', width:'30px', cursor:'pointer'}}></div>
           </div>
         </div>
       </div>
